@@ -30,11 +30,11 @@ jupyter notebook                    # open the notebooks in the order listed und
 
 This is a Mini-Project for SC1015 - Introduction to Data Science and Artificial Intelligence.
 
-In this project, we leverage various machine learning models with the aim of creating a model which can recognise handwritten digits accurately. From the rudimentary Decision Tree Model, we progress towards the Logistic Regression, K-Nearest Neighbours and Neural Network models, increasing in accuracy and sophistication each time. This project not only documents our results, but also our growth as data science students. 
+In this project we compare several machine learning models, aiming for one that recognises handwritten digits accurately. From the rudimentary Decision Tree Model, we progress towards the Logistic Regression, K-Nearest Neighbours and Neural Network models, increasing in accuracy and sophistication each time. This project not only documents our results, but also our growth as data science students. 
 
 ## Problem Definition
 
-- How might we leverage machine learning to automate the data entry process for cheques?
+- How might we use machine learning to automate the data entry process for cheques?
 - Which model might be best to do so?
 
 ## Dataset
